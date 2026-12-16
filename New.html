@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RAWABI — PRIVATE EDITION · 001</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;600;700&family=Cinzel:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            midnight: '#08090D',
+            navydeep: '#0E111A',
+            champagne: '#C5A880',
+            champagnelight: '#E2C9A3',
+            offwhite: '#F3F1ED',
+            mutedtext: '#8E93A2'
+          },
+          fontFamily: {
+            serifEn: ['"Cinzel"', '"Playfair Display"', 'serif'],
+            sansEn: ['"Playfair Display"', 'serif'],
+            serifAr: ['"Amiri"', 'serif'],
+            sansAr: ['"Cairo"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #08090D;
+      color: #F3F1ED;
+      font-family: 'Cairo', sans-serif;
+      scroll-behavior: smooth;
+    }
+    .gold-line {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(197, 168, 128, 0.55), transparent);
+    }
+  </style>
+</head>
+<body class="bg-midnight text-offwhite selection:bg-champagne/30 selection:text-champagnelight">
+
+  <!-- شريط تنقل الشابترات -->
+  <nav class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 flex items-center gap-2 px-4 py-2 rounded-full bg-navydeep/90 border border-champagne/30 backdrop-blur-md text-xs font-serifEn tracking-widest">
+    <a href="#top" class="px-2.5 py-1 rounded-full hover:text-champagnelight transition">00</a>
+    <a href="#ch-01" class="px-2.5 py-1 rounded-full hover:text-champagnelight transition">01</a>
+    <a href="#ch-02" class="px-2.5 py-1 rounded-full hover:text-champagnelight transition">02</a>
+    <a href="#ch-03" class="px-2.5 py-1 rounded-full hover:text-champagnelight transition">03</a>
+    <a href="#ch-04" class="px-2.5 py-1 rounded-full hover:text-champagnelight transition">04</a>
+  </nav>
+
+  <!-- Landing -->
+  <header id="top" class="min-h-screen flex flex-col items-center justify-center text-center px-6 py-20 bg-gradient-to-b from-midnight via-navydeep to-midnight">
+    <p class="font-serifEn text-xs sm:text-sm tracking-[0.35em] text-champagne uppercase mb-4">
+      PRIVATE EDITION · 001
+    </p>
+    <div class="w-36 gold-line mb-6"></div>
+    <h1 class="font-serifEn text-4xl sm:text-6xl tracking-[0.22em] text-champagnelight mb-4">
+      RAWABI
+    </h1>
+    <p class="font-serifAr text-xl sm:text-2xl text-offwhite/90 mb-3">
+      8 RAJAB · ٨ رجب
+    </p>
+    <p class="font-serifEn text-xs tracking-[0.28em] text-mutedtext uppercase">
+      ONE OF A KIND · ONE BY ONE
+    </p>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-6 space-y-24 pb-32">
+
+    <!-- Chapter 01 -->
+    <section id="ch-01" class="pt-10 border-t border-champagne/15">
+      <p class="font-serifEn text-xs tracking-[0.3em] text-champagne mb-2">CHAPTER 01 · NEW YEAR</p>
+      <h2 class="font-serifAr text-3xl text-champagnelight mb-6">بداية عام جديد</h2>
+      <p class="text-offwhite/85 leading-relaxed">
+        اكتب هنا نص الفصل الأول الخاص ببداية السنة واللحظات التي جمعتكما.
+      </p>
+    </section>
+
+    <!-- Chapter 02 -->
+    <section id="ch-02" class="pt-10 border-t border-champagne/15">
+      <p class="font-serifEn text-xs tracking-[0.3em] text-champagne mb-2">CHAPTER 02 · CHARACTER</p>
+      <h2 class="font-serifAr text-3xl text-champagnelight mb-6">ملامح الشخصية</h2>
+      <p class="text-offwhite/85 leading-relaxed">
+        اكتب هنا نص الفصل الثاني عن حضور روابي، طباعها، والأثر الذي تتركه.
+      </p>
+    </section>
+
+    <!-- Chapter 03 -->
+    <section id="ch-03" class="pt-10 border-t border-champagne/15">
+      <p class="font-serifEn text-xs tracking-[0.3em] text-champagne mb-2">CHAPTER 03 · MEMORIES</p>
+      <h2 class="font-serifAr text-3xl text-champagnelight mb-6">الذكريات واللقطات</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="p-4 rounded-xl bg-navydeep border border-champagne/20 text-sm text-mutedtext">ذكرى 01 — أضف رابط الصورة أو الوصف هنا</div>
+        <div class="p-4 rounded-xl bg-navydeep border border-champagne/20 text-sm text-mutedtext">ذكرى 02 — أضف رابط الصورة أو الوصف هنا</div>
+        <div class="p-4 rounded-xl bg-navydeep border border-champagne/20 text-sm text-mutedtext">ذكرى 03 — أضف رابط الصورة أو الوصف هنا</div>
+        <div class="p-4 rounded-xl bg-navydeep border border-champagne/20 text-sm text-mutedtext">ذكرى 04 — أضف رابط الصورة أو الوصف هنا</div>
+      </div>
+    </section>
+
+    <!-- Chapter 04 -->
+    <section id="ch-04" class="pt-10 border-t border-champagne/15">
+      <p class="font-serifEn text-xs tracking-[0.3em] text-champagne mb-2">CHAPTER 04 · LETTER</p>
+      <h2 class="font-serifAr text-3xl text-champagnelight mb-6">رسالة</h2>
+      <div class="p-6 sm:p-8 rounded-2xl bg-navydeep/80 border border-champagne/25 space-y-4 font-serifAr text-lg leading-loose text-champagnelight/95">
+        <p>في يوم ميلادك، أتمنى لك سنة ما يشبهها إلا الفرح، سنة تتحقق فيها كل أمانيك خطوة ورا خطوة، وتكون أيامك خفيفة، مليانة راحة بال ونجاحات ترفع راسك وتفرح قلبك.</p>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>
